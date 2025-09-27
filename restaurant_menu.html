@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<head>
+    <title>Coffee n Cakes</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Antic+Slab&display=swap');
+
+        body{
+            background-color: #f1cfff;
+            font-family: "Antic Slab", serif;
+            font-size: 1.1em;
+        }
+        #coffee,#croissant,#velvet-cake{
+            border-radius: 20px;
+        }
+        #special-request{
+            border-radius: 10px;
+        }
+        .button{
+            border-radius: 15px;
+            padding: 5px;
+        }
+        #header-img{
+            display:inline-block
+        }
+        header h1{
+            display: inline;
+        }
+        ul{
+            display: inline;
+        }
+        nav{
+            display: inline;
+        }
+
+        ul li{
+            display: inline;
+            padding: 10px;
+            font-size: 1.5em;
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <img src="coffee-cup_3.png" alt="site logo" id="header-img">
+        <h1>Coffee n Cakes</h1>
+        <nav>
+            <ul>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#order-form">Order</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="menu">
+            <h2>Menu</h2>
+            <p>Treat yourself to an amazing variety of coffee brews and cakes made with top class bakers and barristas!!</p>
+            <article>
+                <h3>Coffee</h3>
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/A_small_cup_of_coffee.JPG/1200px-A_small_cup_of_coffee.JPG" alt="cup of coffee" width="150px">
+                <p><i>Freshly brewed coffee. Caf or decaf. It's your choice <br><b>$1.50</b></i></p>
+            </article>
+
+            <article>
+                <h3>Croissant</h3>
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/2018_01_Croissant_IMG_0685.JPG/405px-2018_01_Croissant_IMG_0685.JPG" alt="image of croissant" width="150px">
+                <p><i>Enjoy freshly made croissant. Made by top class bakers from France <br><b>$2.50</b></i></p>
+            </article>
+
+            <article>
+                <h3>Velvet Cake</h3>
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Red_Velvet_Cake_Waldorf_Astoria.jpg/1280px-Red_Velvet_Cake_Waldorf_Astoria.jpg" alt="red velvet cake" width="150px">
+                <p><i>Unique layered cake with ermine icing and cream cheese icing. Fancy, exotic and sweet.<br><b>$5.50</b></i></p>
+            </article>
+
+
+        </section>
+
+        <section id="order-form">
+            <h2>Place Your Order</h2>
+            <form action="">
+                <p>Enter the Quantity</p>
+                <label for="coffee">Coffee</label>
+                <input type="number" min="0" id="coffee">
+                <br><br>
+                <label for="croissant">Croissant</label>
+                <input type="number" min="0" id="croissant">
+                <br><br>
+                <label for="velvet-cake">Velvet Cake</label>
+                <input type="number" min="0" id="velvet-cake">
+                <br><br>
+
+                <p>What kind of Velvet Cake</p>
+                <input type="checkbox" name="velvet-cake" id="chocolate-velvet" value="chocolate-velvet">
+                <label for="chocolate-velvet">Chocolate Velvet</label>
+                <br>
+                <input type="checkbox" name="velvet-cake" id="orange-velvet" value="orange-velvet">
+                <label for="orange-velvet">Orange Velvet</label>
+                <br>
+                <input type="checkbox" name="velvet-cake" id="raspberry-velvet" value="raspberry-velvet">
+                <label for="raspberry-velvet">Raspberry Velvet</label>
+                <br>
+                <input type="checkbox" name="velvet-cake" id="white-velvet" value="white-velvet">
+                <label for="white-velvet">White Velvet</label>
+                <br><br>
+                <label for="special-request">Notes to our barristas and chefs</label>
+                <br>
+                <textarea name="special-request" id="special-request" rows="6"></textarea>
+                <br><br>
+                <input type="submit" value="Go To Checkout" class="button">
+            </form>
+        </section>
+    </main>
+    <footer>
+        <hr>
+        <p>Made with Love by laureanLitunya</p>
+        <p>&copy;2024</p>
+    </footer>
+</body>
+</html>
